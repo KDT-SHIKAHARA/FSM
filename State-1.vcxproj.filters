@@ -13,5 +13,84 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="ヘッダー ファイル\SceneState">
+      <UniqueIdentifier>{624a461d-416a-4164-8848-455e5203d9c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Enemy">
+      <UniqueIdentifier>{dbff4113-1761-4013-9ea4-f6223de47f5c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Enemy\state">
+      <UniqueIdentifier>{4a31e61e-b942-4450-a240-bd4fd6989550}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Enemy\state\Patrol">
+      <UniqueIdentifier>{5eb05a6f-40ef-4ea0-84d0-310501094443}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Enemy\state\Idle">
+      <UniqueIdentifier>{cb3ed03c-6d9d-4dad-bea5-4eb5f00bd547}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Enemy\Event">
+      <UniqueIdentifier>{b92575e4-9a28-4642-aaff-0bb0f518c221}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Enemy\state\Chase">
+      <UniqueIdentifier>{3a841712-a4a2-4d08-9519-6e2a9bcea665}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="program\GameManager.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Input.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="program\TitleState.h">
+      <Filter>ヘッダー ファイル\SceneState</Filter>
+    </ClInclude>
+    <ClInclude Include="program\GameState.h">
+      <Filter>ヘッダー ファイル\SceneState</Filter>
+    </ClInclude>
+    <ClInclude Include="program\MainMenuState.h">
+      <Filter>ヘッダー ファイル\SceneState</Filter>
+    </ClInclude>
+    <ClInclude Include="program\InGame.h">
+      <Filter>ヘッダー ファイル\SceneState</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Result.h">
+      <Filter>ヘッダー ファイル\SceneState</Filter>
+    </ClInclude>
+    <ClInclude Include="program\Enemy.h">
+      <Filter>ヘッダー ファイル\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="program\EnemyState.h">
+      <Filter>ヘッダー ファイル\Enemy\state</Filter>
+    </ClInclude>
+    <ClInclude Include="program\EnemyIdle.h">
+      <Filter>ヘッダー ファイル\Enemy\state\Idle</Filter>
+    </ClInclude>
+    <ClInclude Include="program\EnemyPatrol.h">
+      <Filter>ヘッダー ファイル\Enemy\state\Patrol</Filter>
+    </ClInclude>
+    <ClInclude Include="program\EnemyEvent.h">
+      <Filter>ヘッダー ファイル\Enemy\Event</Filter>
+    </ClInclude>
+    <ClInclude Include="program\EnemyChase.h">
+      <Filter>ヘッダー ファイル\Enemy\state\Chase</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="program\main.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="program\EnemyIdle.cpp">
+      <Filter>ヘッダー ファイル\Enemy\state\Idle</Filter>
+    </ClCompile>
+    <ClCompile Include="program\EnemyPatrol.cpp">
+      <Filter>ヘッダー ファイル\Enemy\state\Patrol</Filter>
+    </ClCompile>
+    <ClCompile Include="program\EnemyEvent.cpp">
+      <Filter>ヘッダー ファイル\Enemy\Event</Filter>
+    </ClCompile>
+    <ClCompile Include="program\EnemyChase.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
